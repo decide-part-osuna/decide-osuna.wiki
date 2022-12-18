@@ -16,6 +16,11 @@ Total months: 41.8
 | antsermen               |     5 |      3 |   826 |     29 |     18 | 6.9/19.1/ 7.0   |
 | alvarok999              |     5 |      2 |   684 |     13 |     27 | 5.7/ 8.6/10.5   |
 | andvarbay               |     4 |      1 |   329 |     20 |     14 | 2.8/13.2/ 5.5   |
+| Antonio Roberto Serrano |     3 |      0 |    59 |     18 |      9 | 0.5/11.8/ 3.5   |
+| Pablo Santos Pérez      |     3 |      0 |     8 |     29 |      4 | 0.1/19.1/ 1.6   |
+| Alvaro Gomez Nieto      |     2 |      0 |     0 |      6 |      0 | 0.0/ 3.9/ 0.0   |
+| Andrés Vargas Bayón     |     2 |      0 |     0 |      8 |      0 | 0.0/ 5.3/ 0.0   |
+
 
 Comentar que las horas que aparecen son horas aproximadas, y llevadas a la baja, ya que hemos dedicado además de estas horas de estudio e investigación. Por otro lado Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tantas líneas de código. Teniendo en cuenta que en el primer commits se añadieron 8293, el compañero Pablo habría realizado 1697 LoC.
 
