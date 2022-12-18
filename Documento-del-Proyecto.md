@@ -24,7 +24,7 @@ Serrano Mena, Antonio Roberto| HH | XX | YY | ZZ | II | Ver en apartado “Descr
 Talero Frías, Juan Manuel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Vargas Bayón, Andrés| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
-
+Nota: Con el comando "git log" aparecen todos los commits, los que están bien formulados (según nuestra política de commits) se han contado por un lado y los que no (como por ejemplo "Merge branch x into x" propio de aceptar una pull request) se han contado por otro.
 <p>Las tablas contienen la información de cada miembro del proyecto y el total de la siguiente forma:</p>
 <ul>
 <li>Horas: número de horas empleadas en el proyecto</li>
