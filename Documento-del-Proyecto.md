@@ -77,7 +77,7 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
 * Visualización. Este subsistema es el encargado de recoger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas. También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto plano, etc.
 
 	Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
-* Censo
+* Censo 
    * Importar censo desde Excel
    * Exportar censo a diferentes formatos.
    * Filtrar censos según distintos parámetros.
@@ -87,8 +87,8 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
    * Correo al terminar las votaciones.
    * Ordenar votaciones según sus atributos.
    * Front-end de votaciones.
-
-Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
+        
+        Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
 * Autenticación
    * Nuevo inicio de sesión que muestra errores.
    * Registro e inicio de sesión con Google usando Oauth.
