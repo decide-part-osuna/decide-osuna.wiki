@@ -102,3 +102,4 @@ Por último, ya podremos ejecutar el módulos o módulos seleccionados en la con
 
 ## Referencias
 
+https://github.com/EGCETSII/decide/blob/master/doc/subsistemas.md
