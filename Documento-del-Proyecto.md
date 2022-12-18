@@ -43,7 +43,7 @@ de terceros</li>
 decide-part-osuna-1: cambios en censo (importar y exportar, filtrar) y en votaciones (diferentes preguntas en una votación, correo al terminar la votación, preguntas de sí y no, ordenar votaciones por parámetros y frontend de votaciones).
 </li>
 <li>
-decide-part-osuna-2: cambios en autenticación (iniciar sesión con Google, página de inicio, autenticación con OAuth, registro de usuarios).
+decide-part-osuna-2: cambios en autenticación (iniciar sesión con Google, página de inicio, autenticación con OAuth, registro de usuarios, nuevo inicio de sesión).
 </li>
 </ul>
 
@@ -88,6 +88,12 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
    * Ordenar votaciones según sus atributos.
    * Front-end de votaciones.
 
+Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
+* Autenticación
+   * Nuevo inicio de sesión que muestra errores.
+   * Registro e inicio de sesión con Google usando Oauth.
+   * Nuevo registro con validadores.
+   * Tests de carga de inicio de sesión y registro.
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
