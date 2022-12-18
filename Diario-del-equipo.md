@@ -1,10 +1,10 @@
-# Nombre del proyecto, por ejemplo: decide-part-osuna-1
+# decide-part-osuna-1
 
     * grupo 3 
     * Curso escolar: 2022/2023
     * Asignatura: Evolución y gestión de la configuración
 
-# Miembros del grupo (en orden alfabético según apellido):
+# Miembros del grupo:
 
     Gómez Nieto, Álvaro
     López Serrano, José María
@@ -32,10 +32,13 @@ decide-osuna-part-2: Andrés Vargas Bayón, Antonio Roberto Serrano Mena, Daniel
   * Acuerdo 2022-01-03: en caso de que se necesiten más tareas, se pueden realizar tareas del módulo de traducción.
 
 
-ACTA 2021-02
+## ACTA 20212-02
 
-    Asistentes: A, B, C
-    Acuerdos tomados:
-        Acuerdo 2021-02-01: redacción del acuerdo
-        ..
-        Acuerdo 2021-02-NN: redacción del acuerdo
+* Asistentes: Álvaro Gómez Nieto, Álvaro Paradas Borrego, David Sabugueiro Troya, José María Lopez Serrano, Pablo Santos Pérez
+* Acuerdos tomados:
+  * Acuerdo 2022-02-01: Las tareas serán asignadas según procede (tarea: miembro): 
+Reutilización de censo entre diferentes votaciones: Álvaro Paradas Borrego
+Frontend de Administración de Censo: José María López Serrano
+Exportación de censo: Álvaro Gómez Nieto
+Importación de censo: David Sabugueiro Troya
+Filtrado de censos: Pablo Santos Pérez
