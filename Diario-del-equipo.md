@@ -97,12 +97,12 @@ decide-osuna-part-2: Andrés Vargas Bayón, Antonio Roberto Serrano Mena, Daniel
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, José Ramón Arias Expósito.
 * Acuerdos tomados:
   * Acuerdo 2022-02-01: Las tareas serán asignadas según procede (tarea: miembro): 
-Autenticación por LDAP externo: Juan Manuel Talero Frías
-Autenticación con OAuth: Andrés Vargas Bayón
-Registro de usuario: Antonio Roberto Serrano Mena
-Autenticación por email: José Ramón Arias Expósito
-Autenticación con redes sociales: Daniel Enríquez Díaz
-Creación de API para usuarios: María del Carmen García García
+Autenticación por LDAP externo: Juan Manuel Talero Frías,
+Autenticación con OAuth: Andrés Vargas Bayón,
+Registro de usuario: Antonio Roberto Serrano Mena,
+Autenticación por email: José Ramón Arias Expósito,
+Autenticación con redes sociales: Daniel Enríquez Díaz,
+Creación de API para usuarios: María del Carmen García García,
 
 ###  ACTA 2022-03
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Pablo Santos Pérez, Álvaro Gómez Nieto.
