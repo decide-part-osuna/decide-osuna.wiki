@@ -97,6 +97,8 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
+El proceso de desarrollo comenzó en la primera reunión con el reparto de tareas, acordando los subsistemas en los que queríamos trabajar. Tras esto y ver las propuestas de mejora dadas en la wiki de la asignatura, a cada miembro del equipo se le asignó una tarea.
+
 ## Entorno de desarrollo 
 
 Para nuestro proyecto, hemos utilizado un entorno virtual de python, que se crea con el comando python3.8 -m venv <nombre>. Cada miembro del grupo tiene su entorno virtual en local. Para acceder a este entorno, se utiliza nombre/bin/activate. Una vez dentro de este entorno, hay que instalar el paquete de requisitos ubicado en la carpeta principal del proyecto, llamado requirements.txt, en el que se encuentran todas las dependencias que hacen funcionar al sistema completo. Para instalarlas, se ejecuta “pip install -r requirements.txt”, e indicará que todos los requisitos se han instalado correctamente. 
