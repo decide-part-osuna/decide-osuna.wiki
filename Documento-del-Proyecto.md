@@ -70,7 +70,7 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
    * Importar censo desde Excel
    * Exportar censo a diferentes formatos.
    * Filtrar censos según distintos parámetros.
-   * Votaciones
+* Votaciones
    * Añadir varias preguntas a una misma votación.
    * Votaciones de sí y no.
    * Correo al terminar las votaciones.
