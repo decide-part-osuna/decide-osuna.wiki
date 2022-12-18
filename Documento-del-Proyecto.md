@@ -27,8 +27,14 @@ de terceros</li>
 </ul>
 <h3><a id="user-content-integración-con-otros-equipos" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#integración-con-otros-equipos"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Integración con otros equipos</h3>
 <p>Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:</p>
-* decide-part-osuna-1: cambios en censo (importar y exportar, filtrar) y en votaciones (diferentes preguntas en una votación, correo al terminar la votación, preguntas de sí y no, ordenar votaciones por parámetros y frontend de votaciones).
-* decide-part-osuna-2: cambios en autenticación (iniciar sesión con Google, página de inicio, autenticación con OAuth, registro de usuarios).
+<ul>
+<li>
+decide-part-osuna-1: cambios en censo (importar y exportar, filtrar) y en votaciones (diferentes preguntas en una votación, correo al terminar la votación, preguntas de sí y no, ordenar votaciones por parámetros y frontend de votaciones).
+</li>
+<li>
+decide-part-osuna-2: cambios en autenticación (iniciar sesión con Google, página de inicio, autenticación con OAuth, registro de usuarios).
+</li>
+</ul>
 
 # Resumen ejecutivo
 
