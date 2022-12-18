@@ -3,6 +3,23 @@
 <p>El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:</p>
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto para decide-part-osuna-1</h3>
 
+Nos hemos basado en un módulo llamado git-fame para obtener las características, hemos obtenido lo siguiente:
+Total commits: 152
+Total ctimes: 382
+Total files: 256
+Total hours: 32.9
+Total loc: 11896
+Total months: 41.8
+| Author                  |   hrs |   mths |   loc |   coms |   fils |  distribution   |
+|:------------------------|------:|-------:|------:|-------:|-------:|:----------------|
+| pabsanper               |     7 |     36 |  9990 |     29 |    184 | 84.0/19.1/71.9  |
+| antsermen               |     5 |      3 |   826 |     29 |     18 | 6.9/19.1/ 7.0   |
+| alvarok999              |     5 |      2 |   684 |     13 |     27 | 5.7/ 8.6/10.5   |
+| andvarbay               |     4 |      1 |   329 |     20 |     14 | 2.8/13.2/ 5.5   |
+
+Comentar que las horas que aparecen son horas aproximadas, y llevadas a la baja, ya que hemos dedicado horas de estudio e investigación
+
+
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
