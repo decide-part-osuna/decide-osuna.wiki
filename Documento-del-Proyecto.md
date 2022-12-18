@@ -4,12 +4,12 @@
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto para decide-part-osuna-1</h3>
 
 <p>Nos hemos basado en un módulo llamado git-fame para obtener las características, hemos obtenido lo siguiente:</p>
-<p>Total commits: 152
+Total commits: 152
 Total ctimes: 382
 Total files: 256
 Total hours: 32.9
 Total loc: 11896
-Total months: 41.8</p>
+Total months: 41.8
 | Author                  |   hrs |   mths |   loc |   coms |   fils |  distribution   |
 |:------------------------|------:|-------:|------:|-------:|-------:|:----------------|
 | pabsanper               |     7 |     36 |  9990 |     29 |    184 | 84.0/19.1/71.9  |
