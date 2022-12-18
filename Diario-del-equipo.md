@@ -4,7 +4,7 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
-# Miembros del grupo:
+##  Miembros del grupo:
 
 * Gómez Nieto, Álvaro
 * López Serrano, José María
@@ -12,7 +12,7 @@
 * Sabugueiro Troya, David
 * Santos Pérez, Pablo
 
-# Resumen de total de reuniones empleadas en el equipo
+##  Resumen de total de reuniones empleadas en el equipo
 
 * Total de reuniones: 4
 * Total de reuniones presenciales: 1
@@ -20,8 +20,8 @@
 * Total de tiempo empleado en reuniones presenciales: 30 minutos
 * Total de tiempo empleado en reuniones virtuales: 60 minutos
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2022-01
+##  Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+###  ACTA 2022-01
 
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, Pablo Santos Pérez, Álvaro Paradas Borrego.
 * Acuerdos tomados:
@@ -32,7 +32,7 @@ decide-osuna-part-2: Andrés Vargas Bayón, Antonio Roberto Serrano Mena, Daniel
   * Acuerdo 2022-01-03: en caso de que se necesiten más tareas, se pueden realizar tareas del módulo de traducción.
 
 
-## ACTA 2022-02
+###  ACTA 2022-02
 
 * Asistentes: Álvaro Gómez Nieto, Álvaro Paradas Borrego, David Sabugueiro Troya, José María Lopez Serrano, Pablo Santos Pérez
 * Acuerdos tomados:
@@ -43,19 +43,19 @@ Exportación de censo: Álvaro Gómez Nieto
 Importación de censo: David Sabugueiro Troya
 Filtrado de censos: Pablo Santos Pérez
 
-## ACTA 2022-03
+###  ACTA 2022-03
 
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Pablo Santos Pérez, Álvaro Gómez Nieto.
 * Acuerdos tomados:
   * Acuerdo 2022-03-01: Antonio Roberto Serrano Mena será el encargado de realizar la plantilla de issues para ambos equipos conforme a lo que se habló en la reunión.
 
-## ACTA 2022-04
+### ACTA 2022-04
 
 * Asistentes: Álvaro Gómez Nieto, Pablo Santos Pérez.
 * Acuerdos tomados:
   * Acuerdo 2022-04-01: El resto de miembros no presentes han abandonado la asignatura, quedando el grupo decide-osuna-part-1 con los dos siguientes integrantes: Álvaro Gómez Nieto y Pablo Santos Pérez.
 
-## ACTA 2022-05
+### ACTA 2022-05
 
 * Asistentes: Álvaro Gómez Nieto, Pablo Santos Pérez.
 * Acuerdos tomados:
