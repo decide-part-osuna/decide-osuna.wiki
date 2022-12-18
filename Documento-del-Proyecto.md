@@ -135,6 +135,8 @@ Por último, ya podremos ejecutar el módulos o módulos seleccionados en la con
 
 ## Ejercicio de propuesta de cambio
 
+Para proponer un cambio atendiendo a nuestro documento de gestión de incidencias, habría que crear una issue con la etiqueta change y como nombre el cambio a realizar. Si procediera, se puede introducir una descripción ampliando los detalles del cambio.
+
 ## Conclusiones y trabajo futuro
 
 Como conclusión, ambos grupos queremos destacar que la realización de este trabajo nos ha brindado la oportunidad de conocer herramientas como Docker, Github Actions, Vagrant, Ansible... que nos han parecido muy útiles y estamos seguros que usaremos en el futuro. Además, la definición de plantillas para commits y para incidencias nos ha resultado cómoda para tener una guía fija que respetar. El abandono de la asignatura por parte de la mayoría de los miembros de ambos equipos nos ha ayudado para reforzar la comunicación entre la pareja de cada grupo pero nos ha dificultado llegar a completar las tareas que se repartieron inicialmente.
