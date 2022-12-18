@@ -21,12 +21,12 @@ Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tan
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Gómez Nieto, Álvaro| 65 | 13 | 684 | 9 | 6 | Implementado importar y exportar censos, crear preguntas de sí y no y ordenar votaciones con un frontend. Los test cubren voting y census.
+Gómez Nieto, Álvaro| 65 | 13 | 684 | 9 | 6 | Implementado importar y exportar censos, crear preguntas de sí y no y ordenar votaciones con un frontend. Los test cubren voting y census. Además de la implementación en Docker
 López Serrano, José María| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Paradas Borrego, Álvaro|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Sabugueiro Troya, David| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Santos Pérez, Pablo| 75 | 29 | 1697 | 19 | 16 | Implementado filtrado en censo, añadir varias preguntas en votación, correo al terminar votaciones. De los test implementados 6 han sido modificaciones de test existentes, el resto han sido test creados en voting, census y visualizer
-TOTAL | 140 | 42 | 2381 | 28 | 22 | Implementado importar y exportar censos, crear preguntas de sí y no, ordenar votaciones con un frontend, filtrado en censo, añadir varias preguntas en votación, correo al terminar votaciones. Además de coberturas de test en census, voting y visualizer.
+Santos Pérez, Pablo| 75 | 29 | 1697 | 19 | 16 | Implementado filtrado en censo, añadir varias preguntas en votación, correo al terminar votaciones. De los test implementados 6 han sido modificaciones de test existentes, el resto han sido test creados en voting, census y visualizer. Además de la implementación en Vagrant.
+TOTAL | 140 | 42 | 2381 | 28 | 22 | Implementado importar y exportar censos, crear preguntas de sí y no, ordenar votaciones con un frontend, filtrado en censo, añadir varias preguntas en votación, correo al terminar votaciones. Además de coberturas de test en census, voting y visualizer. Además de la implementación en Docker y Vagrant
 
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto para decide-part-osuna-2</h3>
 
