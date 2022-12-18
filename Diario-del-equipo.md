@@ -4,13 +4,13 @@
     * Curso escolar: 2022/2023
     * Asignatura: Evolución y gestión de la configuración
 
-Miembros del grupo (en orden alfabético según apellido):
+# Miembros del grupo (en orden alfabético según apellido):
 
-    [Gómez Nieto, Álvaro](https://github.com/alvarok999)
-    [López Serrano, José María]
-    [Paradas Borrego, Álvaro]
-    [Sabugueiro Troya, David]
-    [Santos Pérez, Pablo](https://github.com/pabsanper)
+    Gómez Nieto, Álvaro(https://github.com/alvarok999)
+    López Serrano, José María
+    Paradas Borrego, Álvaro
+    Sabugueiro Troya, David
+    Santos Pérez, Pablo(https://github.com/pabsanper)
 
 Resumen de total de reuniones empleadas en el equipo
 
