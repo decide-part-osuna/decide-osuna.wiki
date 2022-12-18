@@ -21,7 +21,7 @@ Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tan
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Gómez Nieto, Álvaro| 65 | 13 | 684 | 9 | 6 | Ver en apartado “Descripción del sistema”
+Gómez Nieto, Álvaro| 65 | 13 | 684 | 9 | 6 | Implementado importar y exportar censos, crear preguntas de sí y no y ordenar votaciones con un frontend. Los test cubren voting y census.
 López Serrano, José María| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Paradas Borrego, Álvaro|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Sabugueiro Troya, David| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
