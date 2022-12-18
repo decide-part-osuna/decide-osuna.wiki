@@ -1,4 +1,4 @@
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
+# Nombre del proyecto, por ejemplo: decide-part-osuna-1
 
     * grupo 3 
     * Curso escolar: 2022/2023
@@ -6,11 +6,11 @@
 
 # Miembros del grupo (en orden alfabético según apellido):
 
-    Gómez Nieto, Álvaro(https://github.com/alvarok999)
+    Gómez Nieto, Álvaro
     López Serrano, José María
     Paradas Borrego, Álvaro
     Sabugueiro Troya, David
-    Santos Pérez, Pablo(https://github.com/pabsanper)
+    Santos Pérez, Pablo
 
 Resumen de total de reuniones empleadas en el equipo
 
