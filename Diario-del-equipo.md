@@ -48,3 +48,15 @@ Filtrado de censos: Pablo Santos Pérez
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Pablo Santos Pérez, Álvaro Gómez Nieto.
 * Acuerdos tomados:
   * Acuerdo 2022-03-01: Antonio Roberto Serrano Mena será el encargado de realizar la plantilla de issues para ambos equipos conforme a lo que se habló en la reunión.
+
+## ACTA 2022-04
+
+* Asistentes: Álvaro Gómez Nieto, Pablo Santos Pérez.
+* Acuerdos tomados:
+  * Acuerdo 2022-04-01: El resto de miembros no presentes han abandonado la asignatura, quedando el grupo decide-osuna-part-1 con los dos siguientes integrantes: Álvaro Gómez Nieto y Pablo Santos Pérez.
+
+## ACTA 2022-05
+
+* Asistentes: Álvaro Gómez Nieto, Pablo Santos Pérez.
+* Acuerdos tomados:
+  * Acuerdo 2022-05-01: Se van a realizar más cambios al proyecto, concretamente al subsistema de Voting, para alcanzar los criterios establecidos. Álvaro Gómez Nieto se encarga de las votaciones de sí/no, de filtrar votaciones por parámetros y del frontend, y de configurar el despliegue en Docker. Pablo Santos Pérez del correo al terminar la votación, varias preguntas en una misma votación, además de la integración contínua y Vagrant.. 
