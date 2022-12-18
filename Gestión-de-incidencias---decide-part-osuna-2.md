@@ -1,4 +1,4 @@
-<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-9d816cc2-7fff-7fe7-e602-ab5681c3c0d3"><span style="font-size:26pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">               Registro de Incidencias</span></p><br /><br /><br /><div dir="ltr" style="margin-left:0pt;" align="center">
+## Registro de incidencias
 
 ID | Descripción | Prioridad | Impacto | Tipo de incidencia | Estado | Resolución
 -- | -- | -- | -- | -- | -- | --
