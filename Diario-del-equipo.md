@@ -1,14 +1,18 @@
-Nombre del proyecto, por ejemplo: decide-part-osuna-1
+Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
 
-    grupo 3 
-    Curso escolar: 2022/2023
+(usar el nombra del proyecto siguiendo el patrón indicado)
+
+    grupo X (1, 2 o 3 según corresponda)
+    Curso escolar: 2021/2022
     Asignatura: Evolución y gestión de la configuración
 
 Miembros del grupo (en orden alfabético según apellido):
 
-    [Gómez Nieto, Álvaro](https://github.com/alvarok999)
     [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-
+    [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+    [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+    [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+    [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 
 Resumen de total de reuniones empleadas en el equipo
 
