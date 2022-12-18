@@ -1,4 +1,4 @@
-<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-28fd7011-7fff-f716-0bfb-eb5e4b2ee441"><span style="font-size:26pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Registro de Incidencias</span></p><br /><br /><br /><div dir="ltr" style="margin-left:0pt;" align="center">
+<p dir="ltr" style="line-height:1.38;text-align: center;margin-top:0pt;margin-bottom:0pt;" id="docs-internal-guid-9d816cc2-7fff-7fe7-e602-ab5681c3c0d3"><span style="font-size:26pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Registro de Incidencias</span></p><br /><br /><br /><div dir="ltr" style="margin-left:0pt;" align="center">
 
 ID | Descripción | Prioridad | Impacto | Tipo de incidencia | Estado | Resolución
 -- | -- | -- | -- | -- | -- | --
@@ -46,9 +46,5 @@ ID | Descripción | Prioridad | Impacto | Tipo de incidencia | Estado | Resoluci
 41 | Test de carga del registro con Locust | Media | Medio | Test | Cerrado | Añadido correctamente el caso de prueba
 42 | Test de carga de login con Locust | Media | Medio | Test | Cerrado | Añadido correctamente el caso de prueba
 43 | Petición de despliegue en algún Paas | Media | Alto | Management | Cerrado | Falta de tiempo
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
-  |   |   |   |   |   |  
 
-</div>
+</div><br />
