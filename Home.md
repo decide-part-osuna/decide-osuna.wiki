@@ -14,11 +14,11 @@ Welcome to the decide-osuna wiki!
 
 Miembro | Implicación
 -- | --
-Apellidos, nombre | [1-10]
-Apellidos, nombre | [1-10]
-Apellidos, nombre | [1-10]
-Apellidos, nombre | [1-10]
-Apellidos, nombre | [1-10]
+Gómez Nieto, Álvaro | 10
+López Serrano, José María | 1
+Paradas Borrego, Álvaro | 1
+Sabugueiro Troya, David | 1
+Santos Pérez, Pablo | 10
 
 <!--EndFragment-->
 
