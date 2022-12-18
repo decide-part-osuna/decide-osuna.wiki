@@ -17,7 +17,7 @@ Total months: 41.8
 | alvarok999              |     5 |      2 |   684 |     13 |     27 | 5.7/ 8.6/10.5   |
 | andvarbay               |     4 |      1 |   329 |     20 |     14 | 2.8/13.2/ 5.5   |
 
-Comentar que las horas que aparecen son horas aproximadas, y llevadas a la baja, ya que hemos dedicado horas de estudio e investigación
+Comentar que las horas que aparecen son horas aproximadas, y llevadas a la baja, ya que hemos dedicado horas de estudio e investigación. Por otro lado Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tantas líneas de código. Teniendo en cuenta que en el primer commits se añadieron 8293, el compañero Pablo habría realizado 1697 LoC.
 
 
 
