@@ -29,7 +29,7 @@ de terceros</li>
 <p>Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:</p>
 <ul>
 <li>
-<a>decide-part-osuna-2</a>: cambios realizados a autenticación</li>
+<a>decide-part-osuna-2</a>: cambios realizados en autenticación.</li>
 <li>
 <h2><a id="user-content-resumen-ejecutivo-800-palabras-aproximadamente" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#resumen-ejecutivo-800-palabras-aproximadamente"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h2><h2>Resumen ejecutivo (800 palabras aproximadamente)</h2>
 <p>Se sintetizará de un vistazo lo hecho en el trabajo y los datos 
