@@ -1,8 +1,8 @@
 # decide-part-osuna-1
 
-    * grupo 3 
-    * Curso escolar: 2022/2023
-    * Asignatura: Evolución y gestión de la configuración
+* grupo 3 
+* Curso escolar: 2022/2023
+* Asignatura: Evolución y gestión de la configuración
 
 # Miembros del grupo:
 
