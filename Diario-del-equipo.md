@@ -25,11 +25,11 @@ Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, Pablo Santos Pérez, Álvaro Paradas Borrego.
 * Acuerdos tomados:
-* * Acuerdo 2022-01-01: Los grupos serán divididos según procede (nombre: miembros): 
+  * Acuerdo 2022-01-01: Los grupos serán divididos según procede (nombre: miembros): 
 decide-osuna-part-1: Pablo Santos Pérez, David Sabugueiro Troya, 
 decide-osuna-part-2: Andrés Vargas Bayón, Antonio Roberto Serrano Mena, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, José Ramón Arias Expósito
-* * Acuerdo 2022-01-02: decide-osuna-part-1 será el grupo encargado del módulo de censo y decide-osuna-part-2 del módulo de autenticación.
-* * Acuerdo 2022-01-03: en caso de que se necesiten más tareas, se pueden realizar tareas del módulo de traducción.
+  * Acuerdo 2022-01-02: decide-osuna-part-1 será el grupo encargado del módulo de censo y decide-osuna-part-2 del módulo de autenticación.
+  * Acuerdo 2022-01-03: en caso de que se necesiten más tareas, se pueden realizar tareas del módulo de traducción.
 
 
 ACTA 2021-02
