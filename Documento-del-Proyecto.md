@@ -21,7 +21,7 @@ Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tan
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Gómez Nieto, Álvaro| HH | XX | YY | 9 | 11 | Ver en apartado “Descripción del sistema”
+Gómez Nieto, Álvaro| HH | 13 | 684 | 9 | 11 | Ver en apartado “Descripción del sistema”
 López Serrano, José María| 0 | 0 | 0 | 0 | 1 | Abandono de la asignatura
 Paradas Borrego, Álvaro|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Sabugueiro Troya, David| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
