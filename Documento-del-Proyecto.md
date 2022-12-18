@@ -37,8 +37,8 @@ Enríquez Díaz, Daniel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 García García, María del Carmen|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Serrano Mena, Antonio Roberto| 67 | 29 | 826 | 13 | 20 | Implementado Registro
 Talero Frías, Juan Manuel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Vargas Bayón, Andrés| 64 | 20 | 329 | 13 | 21 | Implementado Login
-TOTAL | 131 | 49 | 1155 | 26 | 41 | Implementados Registro y Login
+Vargas Bayón, Andrés| 64 | 20 | 329 | 13 | 21 | Implementado Login y Oauth con Google
+TOTAL | 131 | 49 | 1155 | 26 | 41 | Implementados Registro, Login y Oauth con Google
 
 <ul>
 <li>Horas: número de horas empleadas en el proyecto</li>
