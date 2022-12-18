@@ -80,7 +80,21 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo 
+
+Para nuestro proyecto, hemos utilizado un entorno virtual de python, que se crea con el comando python3.8 -m venv <nombre>. Cada miembro del grupo tiene su entorno virtual en local. Para acceder a este entorno, se utiliza nombre/bin/activate. Una vez dentro de este entorno, hay que instalar el paquete de requisitos ubicado en la carpeta principal del proyecto, llamado requirements.txt, en el que se encuentran todas las dependencias que hacen funcionar al sistema completo. Para instalarlas, se ejecuta “pip install -r requirements.txt”, e indicará que todos los requisitos se han instalado correctamente. 
+
+Tras esto tendremos que crearnos nuestra base de datos con postgres:
+   1. sudo su - postgres
+   2. psql -c "create user decide with password 'decide'"
+   3. psql -c "create database decide owner decide"
+
+Entramos en la carpeta del proyecto (cd decide) y realizamos la primera migración para preparar la base de datos que utilizaremos:
+    ./manage.py migrate
+
+Por último, ya podremos ejecutar el módulos o módulos seleccionados en la configuración de la siguiente manera:
+    ./manage.py runserver
+
 
 ## Ejercicio de propuesta de cambio
 
