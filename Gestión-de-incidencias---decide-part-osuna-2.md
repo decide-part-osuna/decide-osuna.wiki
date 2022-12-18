@@ -2,7 +2,6 @@
 
 ID | Descripción | Prioridad | Impacto | Tipo de incidencia | Estado | Resolución
 -- | -- | -- | -- | -- | -- | --
-
 1 | Abandono de la gran mayoría del equipo | Alta | Alto | Management | Cerrado | Se continúa el proyecto con los integrantes que quedan.
 2 | Creación del formulario de registro que crea nuevos usuarios | Media | Alto | Enhacement | Cerrado | Formulario implementado correctamente
 3 | Autenticación con OAuth | Media | Alto | Enhacement | Cerrado | Implementación de la autenticación correctamente
