@@ -66,7 +66,7 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
 * Registro de votos. Se deben almacenar los votos de una forma segura para su posterior procesado.
 * Informe de resultados. Se deben mostrar los resultados de cada una de las votaciones.
 
-	Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas:
+Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas o módulos:
 * Autenticación. En una votación debemos autenticar a los votantes y asegurarnos de que no se vota más de una vez o de que el votante puede votar en esa votación. Para ello debemos autenticar a la persona y esta autenticación ha de ser segura, de tal forma que se reduzca la posibilidad de fraude, suplantación de identidad, etc.
 * Censo. Una parte importante de una votación es el censo, que es el grupo de personas que pueden votar en una votación. Gestionar el censo es una tarea importante a la hora de definir una votación y de controlar quién ha votado y quién no. El censo está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
 * Votaciones. Una votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser voto simple, ordenación de una lista de opciones, elección múltiple, etc.
