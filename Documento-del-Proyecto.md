@@ -57,7 +57,7 @@ Otra ventaja de Decide-Osuna es su capacidad de integración con otras herramien
 
 En resumen, Decide-Osuna es una solución de voto electrónico eficiente y fiable que puede ayudar a profesores y estudiantes a tomar decisiones de manera rápida y sencilla en el ámbito educativo. Su interfaz de usuario amigable y sus medidas de seguridad avanzadas la convierten en una opción atractiva para cualquier organización o comunidad que desee utilizarla. Además, su capacidad de integración con otras herramientas y servicios y su amplia variedad de opciones de configuración y personalización la hacen muy versátil y adaptable a las necesidades de cada usuario.
 
-## Descripción del sistema (1.500 palabras aproximadamente)
+## Descripción del sistema
 
 Decide es un sistema de votación electrónica que permite votar de esta forma, en lugar de hacerlo manual en una urna física. Desde el punto de vista funcional, incluye las siguientes características:
 
