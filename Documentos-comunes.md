@@ -50,3 +50,14 @@ Los mensajes están descritos de forma imperativa, para no dar lugar a dudas en 
 feat: add new search feature
 
 Por último, el título del mensaje no debe sobrepasar en más de 50 caracteres y no se debe añadir punto final.
+
+## Plantilla de issues
+
+Las issues deberán seguir el siguiente formato:
+“Mensaje” + etiqueta.
+
+Este “mensaje” deberá tener relación con la etiqueta que lleve asociada la issue. Además, ese “mensaje” será una breve descripción de lo que se pretenda conseguir con dicha issue, esto quiere decir que si dicha issue tiene una finalidad de generar una nueva implementación, el “mensaje” debe describir muy brevemente de qué trata dicha implementación; como ejemplo se puede tomar la siguiente issue: “Creación de la vista x” - “enhancement”, esta issue está asociada a la etiqueta “enhancement”, utilizadas para referirse a la implementación de alguna nueva funcionalidad, y su mensaje tiene que ver con la creación de una vista, por lo tanto, la issue de ejemplo está solicitando la implementación de una vista llamada “x” que no está creada todavía.
+En caso de que se necesite, se pueden añadir descripciones a la issues.
+
+Nota: Las issues pueden estar asociadas a uno o a varios miembros de uno o varios equipos.
+Nota: Las etiquetas están definidas tanto en github como en el acta de la reunión 5 del equipo decide-part-osuna-2.
