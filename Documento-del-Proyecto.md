@@ -30,8 +30,9 @@ de terceros</li>
 <ul>
 <li>
 <a>decide-part-osuna-2</a>: cambios realizados en autenticación.</li>
+</ul>
 
-Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo (800 palabras aproximadamente)
 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 Descripción del sistema (1.500 palabras aproximadamente)
