@@ -1,7 +1,7 @@
 Esta es una plantilla propuesta para llevar el diario del equipo. Esta plantilla se puede modificar o adaptar según las necesidades pero el diario del equipo debe seguir las recomendaciones que se exponen en este documento y en el enunciado del "Proyecto de curso" que se encuentra disponible en la [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/).
 
 Es importante que no haga un diario con todas las decisiones que tome, solo incluya las que sean de interés para el desarrollo del proyecto en equipo
-Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
+# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
 
 (usar el nombra del proyecto siguiendo el patrón indicado)
 
