@@ -6,21 +6,21 @@
 
 # Miembros del grupo:
 
-Gómez Nieto, Álvaro
-López Serrano, José María
-Paradas Borrego, Álvaro
-Sabugueiro Troya, David
-Santos Pérez, Pablo
+* Gómez Nieto, Álvaro
+* López Serrano, José María
+* Paradas Borrego, Álvaro
+* Sabugueiro Troya, David
+* Santos Pérez, Pablo
 
-Resumen de total de reuniones empleadas en el equipo
+# Resumen de total de reuniones empleadas en el equipo
 
-Total de reuniones: 4
-Total de reuniones presenciales: 1
-Total de reuniones virtuales: 3
-Total de tiempo empleado en reuniones presenciales: 30 minutos
-Total de tiempo empleado en reuniones virtuales: 60 minutos
+* Total de reuniones: 4
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 30 minutos
+* Total de tiempo empleado en reuniones virtuales: 60 minutos
 
-Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 20212-01
 
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, Pablo Santos Pérez, Álvaro Paradas Borrego.
