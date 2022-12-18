@@ -1,0 +1,1 @@
+Metodología de la configuración y plantilla de Issues.
