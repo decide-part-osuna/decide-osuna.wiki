@@ -76,7 +76,7 @@ Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas o módul
 * Post-procesado. Una vez realizado el recuento, tenemos una lista de números, este subsistema se encarga de traducir esa lista de números a un resultado coherente con el tipo de votación. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
 * Visualización. Este subsistema es el encargado de recoger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas. También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto plano, etc.
 
-	Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
+Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
 * Censo 
    * Importar censo desde Excel
    * Exportar censo a diferentes formatos.
@@ -87,12 +87,13 @@ Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas o módul
    * Correo al terminar las votaciones.
    * Ordenar votaciones según sus atributos.
    * Front-end de votaciones.
-        
-  Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
+      
+Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
 * Autenticación
-   * Nuevo inicio de sesión que muestra errores.
+   * Inicio de sesión que muestra errores con validadores.
    * Registro e inicio de sesión con Google usando Oauth.
-   * Nuevo registro con validadores.
+   * Registro que muestra errores con validadores.
+* Carpeta loadtest
    * Tests de carga de inicio de sesión y registro.
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
