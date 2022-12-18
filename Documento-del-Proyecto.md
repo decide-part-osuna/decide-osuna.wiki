@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><h1>Apartados del documento para decide-part-osuna-1</h1>
+<!--StartFragment--><h1>Apartados del documento</h1>
 <p>El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:</p>
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto</h3>
 
@@ -8,8 +8,8 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
 Gómez Nieto, Álvaro| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
 López Serrano, José María| 0 | 0 | 0 | 0 | 1 | Abandono de la asignatura
-Paradas Borrego, Álvaro| HH | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Sabugueiro Troya, David| HH | 0 | 0 | 0 | 0 | Abandono de la asignatura
+Paradas Borrego, Álvaro|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
+Sabugueiro Troya, David| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Santos Pérez, Pablo| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
 
