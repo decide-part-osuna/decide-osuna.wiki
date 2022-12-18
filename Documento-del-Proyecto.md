@@ -35,7 +35,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 Arias Expósito, José Ramón| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Enríquez Díaz, Daniel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 García García, María del Carmen|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Serrano Mena, Antonio Roberto| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
+Serrano Mena, Antonio Roberto| HH | 29 | 826 | 13 | II | Ver en apartado “Descripción del sistema”
 Talero Frías, Juan Manuel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Vargas Bayón, Andrés| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
