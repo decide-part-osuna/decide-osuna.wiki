@@ -49,31 +49,33 @@ En resumen, Decide-Osuna es una solución de voto electrónico eficiente y fiabl
 ## Descripción del sistema (1.500 palabras aproximadamente)
 
 Decide es un sistema de votación electrónica que permite votar de esta forma, en lugar de hacerlo manual en una urna física. Desde el punto de vista funcional, incluye las siguientes características:
-Autenticación de votantes. Se debe verificar que un votante tiene autoridad para participar en la votación.
-Opciones de voto. Dentro de las votaciones, se presentan las diferentes opciones que esta ofrece.
-Registro de votos. Se deben almacenar los votos de una forma segura para su posterior procesado.
-Informe de resultados. Se deben mostrar los resultados de cada una de las votaciones.
+
+* Autenticación de votantes. Se debe verificar que un votante tiene autoridad para participar en la votación.
+* Opciones de voto. Dentro de las votaciones, se presentan las diferentes opciones que esta ofrece.
+* Registro de votos. Se deben almacenar los votos de una forma segura para su posterior procesado.
+* Informe de resultados. Se deben mostrar los resultados de cada una de las votaciones.
+
 	Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas:
-Autenticación. En una votación debemos autenticar a los votantes y asegurarnos de que no se vota más de una vez o de que el votante puede votar en esa votación. Para ello debemos autenticar a la persona y esta autenticación ha de ser segura, de tal forma que se reduzca la posibilidad de fraude, suplantación de identidad, etc.
-Censo. Una parte importante de una votación es el censo, que es el grupo de personas que pueden votar en una votación. Gestionar el censo es una tarea importante a la hora de definir una votación y de controlar quién ha votado y quién no. El censo está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
-Votaciones. Una votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser voto simple, ordenación de una lista de opciones, elección múltiple, etc.
-Cabina de votación. Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de la forma más sencilla posible.
-Almacenamiento de votos. Los votos se almacenan cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no.
-Recuento. Subsistema que se encarga de la parte criptográfica de una votación. La mixnet es una red de ordenadores que generarán una clave compartida para cifrar los votos. De esta manera sólo se podrá descifrar un voto cuando todas las autoridades se pongan de acuerdo, a la hora de hacer el recuento.
-Post-procesado. Una vez realizado el recuento, tenemos una lista de números, este subsistema se encarga de traducir esa lista de números a un resultado coherente con el tipo de votación. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
-Visualización. Este subsistema es el encargado de recoger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas. También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto plano, etc.
+* Autenticación. En una votación debemos autenticar a los votantes y asegurarnos de que no se vota más de una vez o de que el votante puede votar en esa votación. Para ello debemos autenticar a la persona y esta autenticación ha de ser segura, de tal forma que se reduzca la posibilidad de fraude, suplantación de identidad, etc.
+* Censo. Una parte importante de una votación es el censo, que es el grupo de personas que pueden votar en una votación. Gestionar el censo es una tarea importante a la hora de definir una votación y de controlar quién ha votado y quién no. El censo está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
+* Votaciones. Una votación puede definir una o varias preguntas, con diferente número de opciones y diferentes configuraciones. Puede ser voto simple, ordenación de una lista de opciones, elección múltiple, etc.
+* Cabina de votación. Interfaz para votar. Este subsistema se encarga de mostrar la interfaz de voto de una votación en concreto, permitiendo al votante votar de la forma más sencilla posible.
+* Almacenamiento de votos. Los votos se almacenan cifrados en una base de datos, donde tenemos la relación directa de votante y voto. No se puede saber la intención de voto porque el voto estará cifrado en la base de datos, pero sí tendremos la información de quién ha votado y quién no.
+* Recuento. Subsistema que se encarga de la parte criptográfica de una votación. La mixnet es una red de ordenadores que generarán una clave compartida para cifrar los votos. De esta manera sólo se podrá descifrar un voto cuando todas las autoridades se pongan de acuerdo, a la hora de hacer el recuento.
+* Post-procesado. Una vez realizado el recuento, tenemos una lista de números, este subsistema se encarga de traducir esa lista de números a un resultado coherente con el tipo de votación. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
+* Visualización. Este subsistema es el encargado de recoger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas. También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto plano, etc.
 
 	Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
-Censo
-Importar censo desde Excel
-Exportar censo a diferentes formatos.
-Filtrar censos según distintos parámetros.
-Votaciones
-Añadir varias preguntas a una misma votación.
-Votaciones de sí y no.
-Correo al terminar las votaciones.
-Ordenar votaciones según sus atributos.
-Front-end de votaciones.
+* Censo
+   * Importar censo desde Excel
+   * Exportar censo a diferentes formatos.
+   * Filtrar censos según distintos parámetros.
+   * Votaciones
+   * Añadir varias preguntas a una misma votación.
+   * Votaciones de sí y no.
+   * Correo al terminar las votaciones.
+   * Ordenar votaciones según sus atributos.
+   * Front-end de votaciones.
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
