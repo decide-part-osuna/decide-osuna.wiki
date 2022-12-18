@@ -35,12 +35,11 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 Arias Expósito, José Ramón| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Enríquez Díaz, Daniel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 García García, María del Carmen|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Serrano Mena, Antonio Roberto| 67 | 29 | 826 | 13 | 20 | Ver en apartado “Descripción del sistema”
+Serrano Mena, Antonio Roberto| 67 | 29 | 826 | 13 | 20 | Implementado Registro
 Talero Frías, Juan Manuel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Vargas Bayón, Andrés| 64 | 20 | 329 | 13 | 21 | Ver en apartado “Descripción del sistema”
-TOTAL | 131 | 49 | 1155 | 26 | 41 | Descripción breve
-<p>Nota: Con el comando "git log" aparecen todos los commits, los que están bien formulados (según nuestra política de commits) se han contado por un lado y los que no (como por ejemplo "Merge branch x into x" propio de aceptar una pull request) se han contado por otro.</p>
-<p>Las tablas contienen la información de cada miembro del proyecto y el total de la siguiente forma:</p>
+Vargas Bayón, Andrés| 64 | 20 | 329 | 13 | 21 | Implementado Login
+TOTAL | 131 | 49 | 1155 | 26 | 41 | Implementados Registro y Login
+
 <ul>
 <li>Horas: número de horas empleadas en el proyecto</li>
 <li>Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos</li>
