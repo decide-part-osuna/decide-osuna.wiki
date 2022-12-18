@@ -31,7 +31,8 @@ Para que el código sea más fácil de leer
 ### Política de los mensajes de commit
 
 Principalmente, a la hora de realizar los commits hemos llevado a cabo las buenas prácticas que hemos aprendido a lo largo de cursar el grado.
-Cuando un proyecto crece, es necesario que existan ciertas reglas para que el historial sea legible. Para que el historial de commits se vea claro y podamos darle significado a los commits, añadimos un prefijo y una descripción, de la siguiente manera: <tipo-de-commit>: <descripción>
+Cuando un proyecto crece, es necesario que existan ciertas reglas para que el historial sea legible. Para que el historial de commits se vea claro y podamos darle significado a los commits, añadimos un prefijo y una descripción, de la siguiente manera:
+ tipo-de-commit: descripción
 
 Los tipos de commits que hemos creído conveniente incluir en el proyecto serían:
 feat: Una nueva característica para el usuario.
