@@ -76,7 +76,7 @@ Respecto a la arquitectura, Decide cuenta de los siguientes subsistemas o módul
 * Post-procesado. Una vez realizado el recuento, tenemos una lista de números, este subsistema se encarga de traducir esa lista de números a un resultado coherente con el tipo de votación. Este subsistema también es el encargado de aplicar diferentes reglas a los resultados, por ejemplo, aplicar reglas de paridad, ley d'Hondt, etc.
 * Visualización. Este subsistema es el encargado de recoger los datos obtenidos tras el post procesado y pintarlos de una manera gráfica y entendible, generando gráficas y tablas. También se encargará de generar los diferentes informes necesarios de estos resultados, ya sea en formato web, pdf, texto plano, etc.
 
-Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
+	Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los siguientes cambios.
 * Censo 
    * Importar censo desde Excel
    * Exportar censo a diferentes formatos.
@@ -87,18 +87,21 @@ Nuestro grupo, decide-part-osuna-1, con dos integrantes, hemos realizado los sig
    * Correo al terminar las votaciones.
    * Ordenar votaciones según sus atributos.
    * Front-end de votaciones.
-      
-Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
+        
+  Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
 * Autenticación
-   * Inicio de sesión que muestra errores con validadores.
+   * Nuevo inicio de sesión que muestra errores.
    * Registro e inicio de sesión con Google usando Oauth.
-   * Registro que muestra errores con validadores.
-* Carpeta loadtest
+   * Nuevo registro con validadores.
    * Tests de carga de inicio de sesión y registro.
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 
-El proceso de desarrollo comenzó en la primera reunión con el reparto de tareas, acordando los subsistemas en los que queríamos trabajar. Tras esto y ver las propuestas de mejora dadas en la wiki de la asignatura, a cada miembro del equipo se le asignó una tarea.
+El proceso de desarrollo comenzó en la primera reunión con el reparto de tareas, acordando los subsistemas en los que queríamos trabajar. Tras esto y ver las propuestas de mejora dadas en la wiki de la asignatura, a cada miembro del equipo se le asignó una tarea. Tras esto, se crearon las issues en el tablero del repositorio del grupo, y se le asignó acorde al previo acuerdo. Si hubo alguna incidencia, se guarda en el registro de incidencias de la carpeta de Google Drive. Una vez resuelta la tarea, se desplaza a la columna "Done", y se cierra la issue.
+
+Como ejemplo de proceso de desarrollo, vamos a ver la creación de una pregunta de sí/no. Después de la reunión para el reparto de tareas, se le asigna a un miembro la tarea de definir votaciones de sí y no, y se le asigna una issue con este objetivo. Para trabajar en ella sube sus cambios a una rama (esta rama tiene como nombre su uvus), hasta que el proceso esté completo. Para esta tarea, hay que cambiar el modelo de Votación, y darle un campo booleano que indique si la pregunta es de sí y no. Si este campo está marcado como True, se crean dos opciones de voto, una con sí y otra con no. También, se le hace su test correspondiente para comprobar que funciona, y se suben todos los cambios a su rama. Posteriormente, el autor de estos cambios solicita una Pull Request a la rama del grupo, que la aceptará el otro miembro del grupo y comprobará su correcta ejecución. 
+
+Con respecto a las herramientas usadas, se utiliza GitHub como control de cambios y para la logística de issues. Como editor de código hemos usado todos los integrantes Visual Studio Code. Hemos utilizado GitHub Actions también para la integración contínua. Para el despliegue contínuo, se utiliza CleverCloud. Como despliegue en local, se utiliza el entorno virtual de Python, así como Docker para contenedores y Vagrant para máquinas virtuales. Para medir la calidad del código hemos elegido Codacy. Para la base de datos hemos utilizado postgres. Por úlitmo, para las pruebas de vista hemos utilizado Selenium, para las de carga Locust y para las unitarias hemos utilizado el framework de pruebas de Django.
 
 ## Entorno de desarrollo 
 
