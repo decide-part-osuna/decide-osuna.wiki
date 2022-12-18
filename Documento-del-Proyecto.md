@@ -21,11 +21,11 @@ Pablo Santos Pérez realizó el historial de commits, es por eso que aparece tan
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 -- | -- | -- | -- | -- | -- | --
-Gómez Nieto, Álvaro| HH | 13 | 684 | 9 | 11 | Ver en apartado “Descripción del sistema”
+Gómez Nieto, Álvaro| 65 | 13 | 684 | 9 | 6 | Ver en apartado “Descripción del sistema”
 López Serrano, José María| 0 | 0 | 0 | 0 | 1 | Abandono de la asignatura
 Paradas Borrego, Álvaro|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Sabugueiro Troya, David| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Santos Pérez, Pablo| 0 | 29 | 1697 | 0 | 1 | Ver en apartado “Descripción del sistema”
+Santos Pérez, Pablo| 75 | 29 | 1697 | 0 | 16 | Ver en apartado “Descripción del sistema”
 TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
 
 <h3><a id="user-content-indicadores-del-proyecto" class="anchor" aria-hidden="true" href="https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto#indicadores-del-proyecto"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"></svg></a></h3><h3>Indicadores del proyecto para decide-part-osuna-2</h3>
@@ -35,10 +35,10 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 Arias Expósito, José Ramón| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 Enríquez Díaz, Daniel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
 García García, María del Carmen|0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Serrano Mena, Antonio Roberto| HH | 29 | 826 | 13 | 20 | Ver en apartado “Descripción del sistema”
+Serrano Mena, Antonio Roberto| 67 | 29 | 826 | 13 | 20 | Ver en apartado “Descripción del sistema”
 Talero Frías, Juan Manuel| 0 | 0 | 0 | 0 | 0 | Abandono de la asignatura
-Vargas Bayón, Andrés| HH | XX | YY | ZZ | II | Ver en apartado “Descripción del sistema”
-TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
+Vargas Bayón, Andrés| 64 | 20 | 329 | 13 | 21 | Ver en apartado “Descripción del sistema”
+TOTAL | 131 | 49 | 1155 | 26 | 41 | Descripción breve
 <p>Nota: Con el comando "git log" aparecen todos los commits, los que están bien formulados (según nuestra política de commits) se han contado por un lado y los que no (como por ejemplo "Merge branch x into x" propio de aceptar una pull request) se han contado por otro.</p>
 <p>Las tablas contienen la información de cada miembro del proyecto y el total de la siguiente forma:</p>
 <ul>
