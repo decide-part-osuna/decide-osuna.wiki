@@ -88,7 +88,7 @@ Decide es un sistema de votación electrónica que permite votar de esta forma, 
    * Ordenar votaciones según sus atributos.
    * Front-end de votaciones.
         
-     Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
+  Nuestro grupo, decide-part-osuna-2, con dos integrantes, hemos realizado los siguientes cambios.
 * Autenticación
    * Nuevo inicio de sesión que muestra errores.
    * Registro e inicio de sesión con Google usando Oauth.
