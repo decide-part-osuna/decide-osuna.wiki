@@ -21,7 +21,7 @@
 * Total de tiempo empleado en reuniones virtuales: 60 minutos
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 20212-01
+## ACTA 2022-01
 
 * Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Daniel Enríquez Díaz, Juan Manuel Talero Frías, María del Carmen García García, Pablo Santos Pérez, Álvaro Paradas Borrego.
 * Acuerdos tomados:
@@ -32,7 +32,7 @@ decide-osuna-part-2: Andrés Vargas Bayón, Antonio Roberto Serrano Mena, Daniel
   * Acuerdo 2022-01-03: en caso de que se necesiten más tareas, se pueden realizar tareas del módulo de traducción.
 
 
-## ACTA 20212-02
+## ACTA 2022-02
 
 * Asistentes: Álvaro Gómez Nieto, Álvaro Paradas Borrego, David Sabugueiro Troya, José María Lopez Serrano, Pablo Santos Pérez
 * Acuerdos tomados:
@@ -42,3 +42,9 @@ Frontend de Administración de Censo: José María López Serrano
 Exportación de censo: Álvaro Gómez Nieto
 Importación de censo: David Sabugueiro Troya
 Filtrado de censos: Pablo Santos Pérez
+
+## ACTA 2022-03
+
+* Asistentes: Antonio Roberto Serrano Mena, Andrés Vargas Bayón, Pablo Santos Pérez, Álvaro Gómez Nieto.
+* Acuerdos tomados:
+  * Acuerdo 2022-03-01: Antonio Roberto Serrano Mena será el encargado de realizar la plantilla de issues para ambos equipos conforme a lo que se habló en la reunión.
